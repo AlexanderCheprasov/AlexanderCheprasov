@@ -1,16 +1,23 @@
-## Hi there 👋
+## Привет, я Александр 👋
 
-<!--
-**AlexanderCheprasov/AlexanderCheprasov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Продакт-менеджер и сооснователь IT-проектов. Верю, что идеи становятся сильнее, когда их создают вместе.**
 
-Here are some ideas to get you started:
+- 🚀 Сооснователь [ITmode](https://alexandercheprasov.ru/itmode/) — приложения и сообщества для фокуса IT-специалистов.
+- 🤝 Создал вместе с командой [бизнес-клуб «МИЛЬЁН»](https://alexandercheprasov.ru/million38/) для студентов и их проектов.
+- 🧩 Интересуюсь продуктами, сообществами, продуктивностью и тем, как технологии помогают людям.
+- 💬 Открыт к знакомствам и партнёрству: давайте обсудим идеи и совместные проекты.
+- 🌐 [Мой сайт](https://alexandercheprasov.ru/) · [Telegram](https://t.me/alexandercheprasov)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<details>
+<summary>Подробнее обо мне и проектах</summary>
+
+Помогаю командам выстраивать процессы и доводить идеи до результата. Мне интересно соединять людей, продукты и технологии.
+
+**Другие проекты**
+
+- [LifeKPI](https://alexandercheprasov.ru/projects/lifekpi/) — система для целей, задач и привычек.
+- [Онлайн-платформа для изучения SQL](https://alexandercheprasov.ru/sql-platform/) — дипломный проект для студентов-программистов.
+
+На сайте собираю [открытые вопросы](https://alexandercheprasov.ru/questions/) о людях, технологиях и поиске своего пути. Возможно, один из них станет началом интересного разговора.
+
+</details>
