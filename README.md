@@ -2,7 +2,7 @@
 
 **Продакт-менеджер и сооснователь IT-проектов.** Создаю продукты на стыке технологий, продуктивности и сообществ.
 
-- 🛠 Веб и данные: `.html` `.css` `.js` `MySQL` `PostgreSQL` `SQLite`
+- 🛠 Веб и данные: `.html` `.css` `.js` `.ts` `MySQL` `PostgreSQL` `SQLite`
 - 🤖 ИИ и дизайн: `Cursor` `Claude` `ChatGPT` `Figma`
 - 🚀 Проекты: [ITmode](https://alexandercheprasov.ru/itmode/) · [МИЛЬЁН](https://alexandercheprasov.ru/million38/) · [LifeKPI](https://alexandercheprasov.ru/projects/lifekpi/) · [SQL-платформа](https://alexandercheprasov.ru/sql-platform/)
 - 💬 Открыт к партнёрству: **продукты, команды, сообщества**
